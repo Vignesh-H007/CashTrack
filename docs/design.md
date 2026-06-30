@@ -4,13 +4,13 @@ A CLI based expense tracker built in C where user can add and manage their expen
 
 ## **1. Project Goal :**
 
-    *Digital tool for managing expenses
+* Digital tool for managing expenses
 
-    *Help achieve financial goals
+* Help achieve financial goals
 
-    *Eliminate manual log records
+* Eliminate manual log records
 
-    *All with a better user experience
+* All with a better user experience
 
 ## **2. Problem**
 
@@ -23,36 +23,36 @@ While this project addresses general users, it would be useful to students or pe
 ## **4. Features:**
 
 **1. Features in MVP**
-    1. Menu-driven program allowing user to select:
-        * Add a record
-        * View all records
-        * Edit an existing record
-        * Search expense
-        * Exit
+1. Menu-driven program allowing user to select:
+    * Add a record
+    * View all records
+    * Edit an existing record
+    * Search expense
+    * Exit
 
-    2. Adding a record follows a process of **answering few questions**:
-        * How much?
-        * To whom?
-        * When?
-        * Payment method
-        * Additional notes about this expense
+2. Adding a record follows a process of **answering few questions**:
+    * How much?
+    * To whom?
+    * When?
+    * Payment method
+    * Additional notes about this expense
 
-    3. Each record is identified with an **unique ID** (EXP01)
+3. Each record is identified with an **unique ID** (EXP01)
 
-    4. **Confirmation** based saving of the expense record
+4. **Confirmation** based saving of the expense record
 
-    5. Storing records in binary file for **Data persistence** and **Fast access**
+5. Storing records in binary file for **Data persistence** and **Fast access**
 
-    6. Supports editing the fields after saving the record in case of wrong entry
+6. Supports editing the fields after saving the record in case of wrong entry
 
-    7. ASCII color code based error message and success message for better identification.
+7. ASCII color code based error message and success message for better identification.
 
-    2. Future enhancements
-        1. Data export for further analysis
+**2. Future enhancements**
+1. Data export for further analysis
 
-        2. Monthly Reports
+2. Monthly Reports
 
-        3. Password protection
+3. Password protection
 
 ## 5. **Functional Requirements**
 
@@ -85,6 +85,7 @@ While this project addresses general users, it would be useful to students or pe
 1. Main menu
     Select an option out of 5 options listed
 2. Choose an option
+    ```text
     |__ 1. Add new record : 
             Fill prompted fields and allow user to confirm the entry before saving
     |__ 2. View all records :
@@ -92,7 +93,7 @@ While this project addresses general users, it would be useful to students or pe
     |__ 3. Edit an existing record
             If user has entered a field wrongly and realizes later, this option allows them correct it based on a sub menu which lists all the fields and once edited user will be prompted again to confirm the record before saving
     |__ 4. Search 
-            search a particular expense with it's unique ID
+            search a particular expense with it's unique ID```
 3. Return to menu 
     User is directed to main menu again once the operation(step 2) finishes
 
